@@ -1,0 +1,7 @@
+interface:
+  display_name: "Reading Level Up"
+  short_description: "Explain a folder of papers, and how they relate, to someone who has not read them"
+  default_prompt: "Use $readinglevelup to write a reading brief for this category: read the full text, then explain the papers and how they stand to each other."
+
+policy:
+  allow_implicit_invocation: true
